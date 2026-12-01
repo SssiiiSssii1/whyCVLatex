@@ -6,35 +6,32 @@
 
 \documentclass[a4paper,11pt]{article}
 
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+\usepackage[a4paper,left=0.5in,right=0.5in,top=0.45in,bottom=0.45in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+  \usepackage{microtype}
+  \DisableLigatures[f]{encoding = *}
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\else
+  \usepackage{fontspec}
+  \setmainfont{Latin Modern Roman}[Ligatures={TeX,NoCommon},SmallCapsFont={Latin Modern Roman Caps}]
+  \usepackage{microtype}
+\fi
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
+\usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
-\usepackage[english]{babel}
-\usepackage{tabularx}
-\input{glyphtounicode}
 
 \hypersetup{
     pdfauthor={Mohamed Ahmed},
-    pdftitle={Mohamed Ahmed - Resume}
+    pdftitle={Mohamed Ahmed - Resume},
+    pdfsubject={Resume}
 }
-
-
-%----------FONT OPTIONS----------
-% sans-serif
-% \usepackage[sfdefault]{FiraSans}
-% \usepackage[sfdefault]{roboto}
-% \usepackage[sfdefault]{noto-sans}
-% \usepackage[default]{sourcesanspro}
-
-% serif
-% \usepackage{CormorantGaramond}
-% \usepackage{charter}
 
 
 \pagestyle{fancy}
@@ -43,26 +40,23 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
-
 \urlstyle{same}
 
 \raggedbottom
 \raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=2em
 \setlength{\tabcolsep}{0in}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{itemsep=0pt,parsep=0pt,topsep=3pt,partopsep=0pt}
 
 % Sections formatting
 \titleformat{\section}{
   \vspace{-4pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
-% Ensure that generate pdf is machine readable/ATS parsable
-\pdfgentounicode=1
+
 
 %-------------------------
 % Custom commands
@@ -77,31 +71,22 @@
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubSubheading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-3pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-3pt}
 }
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{3pt}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -111,10 +96,10 @@
 
 %----------HEADING----------
 \begin{center}
-    \textbf{\Huge \scshape Mohamed Ahmed} \\ \vspace{1pt}
-    \small Back-End Developer $|$ Egypt \\ \vspace{1pt}
-    +20 106 724 3071 $|$ \href{mailto:mohamedbenahmedabdelfattah@gmail.com}{\underline{mohamedbenahmedabdelfattah@gmail.com}} $|$
-    \href{https://linkedin.com/in/mhamedahmed}{\underline{linkedin.com/in/mhamedahmed}} \\
+    {\Huge \scshape Mohamed Ahmed} \\ \vspace{2pt}
+    {\small Back-End Developer $|$ Egypt} \\ \vspace{1pt}
+    \small +20 106 724 3071 $|$ \href{mailto:mohamedbenahmedabdelfattah@gmail.com}{\underline{mohamedbenahmedabdelfattah@gmail.com}} \\ \vspace{1pt}
+    \small \href{https://linkedin.com/in/mhamedahmed}{\underline{linkedin.com/in/mhamedahmed}} $|$
     \href{https://github.com/SssiiiSssii1}{\underline{github.com/SssiiiSssii1}} $|$
     \href{https://youtube.com/@Diphro_1}{\underline{youtube.com/@Diphro\_1}}
 \end{center}
@@ -194,3 +179,4 @@
 
 %-------------------------------------------
 \end{document}
+
