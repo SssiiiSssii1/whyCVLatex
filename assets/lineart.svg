@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="Line art: a cv.tex text file turns into a clean one-page CV PDF">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="900" height="350" rx="14"/></clipPath>
+    <path id="arrow" d="M338 150 C 400 90, 480 90, 540 150"/>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="900" height="350" fill="#0b1020"/>
+    <g fill="none" stroke="#23304f" stroke-width="1">
+      <path d="M0 60H900M0 120H900M0 180H900M0 240H900M0 300H900"/>
+      <path d="M150 0V350M300 0V350M450 0V350M600 0V350M750 0V350"/>
+    </g>
+    <g transform="translate(0 50)"><g fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <!-- source file -->
+      <path d="M90 52h150l36 36v160a8 8 0 0 1-8 8H90a8 8 0 0 1-8-8V60a8 8 0 0 1 8-8z"/>
+      <path d="M240 52v36h36"/>
+      <path d="M104 106h50M104 132h110M118 154h90M118 176h70M104 200h60M118 222h96" stroke-width="2.5"/>
+      <!-- result page -->
+      <path d="M580 36h170a8 8 0 0 1 8 8v212a8 8 0 0 1-8 8H580a8 8 0 0 1-8-8V44a8 8 0 0 1 8-8z"/>
+      <path d="M610 68h110" stroke-width="4"/>
+      <path d="M626 86h78" stroke-width="2"/>
+      <path d="M598 112h50M598 120h150" stroke-width="2"/>
+      <path d="M598 140h60M598 148h140M610 160h120M610 172h100" stroke-width="2"/>
+      <path d="M598 196h50M598 204h150M610 216h110M610 228h90" stroke-width="2"/>
+      <!-- arrow -->
+      <use href="#arrow" stroke-dasharray="2 9"/>
+      <path d="M522 134L540 150L516 156" />
+    </g>
+    <circle r="5" fill="#f472b6">
+      <animateMotion dur="3s" repeatCount="indefinite"><mpath href="#arrow"/></animateMotion>
+    </circle>
+    <g font-family="'SFMono-Regular', Consolas, Menlo, monospace" fill="#9fb3d9">
+      <text x="104" y="86" font-size="15" fill="#38bdf8">cv.tex</text>
+      <text x="392" y="82" font-size="14" fill="#a78bfa">pdflatex</text>
+      <text x="610" y="276" font-size="13" fill="#9fb3d9" text-anchor="start">CV.pdf</text>
+    </g>
+    </g>
+    <text x="60" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#ffffff" letter-spacing="1">whyCVLatex</text>
+    <text x="62" y="76" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="15" fill="#9fb3d9">Edit a text file. Get a clean one-page PDF.</text>
+  </g>
+</svg>
