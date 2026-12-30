@@ -63,9 +63,7 @@
 %-------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
+  \item\small{#1}
 }
 
 \newcommand{\resumeSubheading}[4]{
@@ -80,6 +78,15 @@
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+% Project heading followed by its proof link on a small second line
+\newcommand{\resumeLinkedHeading}[3]{
+    \item\vspace{3pt}
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+      \footnotesize\href{#3}{\underline{#3}} & \\
     \end{tabular*}\vspace{-3pt}
 }
 
@@ -99,11 +106,12 @@
 %----------HEADING----------
 \begin{center}
     {\Huge \scshape Mohamed Ahmed} \\ \vspace{2pt}
-    {\small Backend Engineer $|$ Node.js, NestJS, TypeScript $|$ Cairo, Egypt (open to remote)} \\ \vspace{1pt}
+    {\small Backend Engineer $|$ Node.js, NestJS, TypeScript} \\ \vspace{1pt}
+    {\footnotesize Cairo, Egypt (EET, UTC+2) $\cdot$ Egyptian citizen, no sponsorship needed $\cdot$ Available immediately $\cdot$ Open to EU/US overlap} \\ \vspace{1pt}
     \small +20 106 724 3071 $|$ \href{mailto:mohamedbenahmedabdelfattah@gmail.com}{\underline{mohamedbenahmedabdelfattah@gmail.com}} \\ \vspace{1pt}
     \small \href{https://linkedin.com/in/mhamedahmed}{\underline{linkedin.com/in/mhamedahmed}} $|$
     \href{https://github.com/SssiiiSssii1}{\underline{github.com/SssiiiSssii1}} $|$
-    \href{https://youtube.com/@Diphro_1}{\underline{youtube.com/@Diphro\_1}}
+    \href{https://diphro-me.vercel.app}{\underline{diphro-me.vercel.app}}
 \end{center}
 
 
@@ -125,7 +133,7 @@
 \section{Experience}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {Backend Developer (Hybrid, Full-Time)}{06/2025 -- 11/2026}
+      {Backend Developer}{06/2025 -- 11/2026}
       {GenTech}{Cairo, Egypt}
       \resumeItemListStart
         \resumeItem{Built backend services for enterprise SaaS and medical mobile applications on NestJS and PostgreSQL, taking them from development to production.}
@@ -134,20 +142,23 @@
         \resumeItem{Worked with frontend and QA teams to ship maintainable releases, owning each release from build to deployment.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
-  \vspace{-\baselineskip}
 
 
 %-----------OPEN SOURCE-----------
 \section{Open Source}
   \resumeSubHeadingListStart
-    \resumeProjectHeading
+    \resumeLinkedHeading
       {\textbf{nestjs/nest} $\vert$ \emph{Kafka microservices: handle malformed reply assigner member metadata (\#18182)}}{2026}
-    \resumeProjectHeading
+      {https://github.com/nestjs/nest/pull/18182}
+    \resumeLinkedHeading
       {\textbf{caddyserver/caddy} $\vert$ \emph{reverseproxy: strip hop-by-hop headers from interim responses (\#8256)}}{2026}
-    \resumeProjectHeading
-      {\textbf{typeorm/typeorm} $\vert$ \emph{document the simple-enum column type (\#12981)}}{2026}
-    \resumeProjectHeading
+      {https://github.com/caddyserver/caddy/pull/8256}
+    \resumeLinkedHeading
+      {\textbf{typeorm/typeorm} $\vert$ \emph{docs: document the simple-enum column type (\#12981)}}{2026}
+      {https://github.com/typeorm/typeorm/pull/12981}
+    \resumeLinkedHeading
       {\textbf{tokio-rs/axum} $\vert$ \emph{resolve RustSec advisories in lockfiles (\#3977)}}{2026}
+      {https://github.com/tokio-rs/axum/pull/3977}
   \resumeSubHeadingListEnd
 
 
@@ -183,18 +194,11 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages \& Frameworks}{: TypeScript, Node.js, NestJS, Express.js, Golang, Ruby, Rust} \\
-     \textbf{APIs \& Architecture}{: RESTful APIs, GraphQL, Microservices, Message Queues (RabbitMQ, BullMQ, Kafka), Multi-tenant SaaS and schema isolation, Real-time Communication (SSE, WebSockets), Task Scheduling (Cron), Clean Architecture, Design Patterns, Postman, ApiDog, Swagger} \\
-     \textbf{Databases}{: PostgreSQL, MongoDB, Redis, TypeORM, Mongoose, Sequelize, Database Design, Migrations, Indexing, Query Optimization} \\
-     \textbf{Integrations}{: Jitsi, Zoom, Paymob, OAuth (Google, Facebook), Email and SMTP (SendGrid, Nodemailer)} \\
-     \textbf{Cloud \& Tools}{: AWS S3, MinIO, Docker, Git/GitHub, CI/CD (GitHub Actions), Sentry} \\
-     \textbf{Security}{: JWT (Access and Refresh Tokens), Cloudflare Turnstile, Rate Limiting} \\
-     \textbf{Practices}{: Unit Testing, i18n} \\
-     \textbf{Languages}{: Arabic (native), English (conversational)}
+     \textbf{Primary}{: TypeScript, Node.js, NestJS, Express.js; PostgreSQL, MongoDB, Redis, TypeORM, Mongoose, Sequelize, database design, migrations, indexing, query optimization; RESTful APIs, JWT (access and refresh tokens), OAuth (Google, Facebook), microservices, SSE and WebSockets, multi-tenant SaaS and schema isolation; Docker, Git/GitHub, CI/CD (GitHub Actions), Swagger, Postman, ApiDog} \\
+     \textbf{Also worked with}{: Golang, Rust, Ruby; GraphQL, message queues (RabbitMQ, BullMQ, Kafka), task scheduling (cron), clean architecture, design patterns; Jitsi, Zoom, Paymob, email and SMTP (SendGrid, Nodemailer); AWS S3, MinIO, Sentry; Cloudflare Turnstile, rate limiting; unit testing, i18n; Arabic (native), English (conversational)}
     }}
  \end{itemize}
 
 
 %-------------------------------------------
 \end{document}
-
